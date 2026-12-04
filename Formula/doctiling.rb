@@ -6,9 +6,9 @@
 class Doctiling < Formula
   desc "Editorial studio for documents and the AI agents that read them — self-hosted"
   homepage "https://doctiling.app"
-  url "https://github.com/doctiling/releases/releases/download/v0.100.2/doctiling-standalone.tar.gz"
-  sha256 "bbf048399392082b7c07a45f80df1f2e11478569940e90894aa3ccf4bacbda2b"
-  version "0.100.2"
+  url "https://github.com/doctiling/releases/releases/download/v0.100.3/doctiling-standalone.tar.gz"
+  sha256 "3f41cf868c40719ab4ecc1ae30d1dab835e066542588e913dc1e56404ad21de0"
+  version "0.100.3"
   license "UNLICENSED"
 
   depends_on "node@20"
